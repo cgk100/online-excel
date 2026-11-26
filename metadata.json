@@ -1,0 +1,6 @@
+{
+  "name": "格致表格 - 多人协同在线 Excel",
+  "description": "支持实时多人协同编辑、公式计算引擎、光标同步与 XLSX 导入导出的在线电子表格。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
